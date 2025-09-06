@@ -32,20 +32,38 @@ const Login = () => {
           type="password"
           id="password"
           placeholder="Enter Password"
-          className="w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 mb-6"
+          className="w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 mb-4"
         />
-        <a href="">Forgot Password?</a>
-        <div>
-          <input type="checkbox" />
-          <label htmlFor="">Remember Me</label>
+
+        <div className="flex justify-between items-center mb-4">
+          <div className="flex items-center">
+            <input
+              type="checkbox"
+              id="remember"
+              className="w-4 h-4 text-blue-500 border-gray-300 rounded focus:ring-blue-500"
+            />
+            <label htmlFor="remember" className="ml-2 text-gray-700 text-sm">
+              Remember Me
+            </label>
+          </div>
+          <a href="#" className="text-sm text-blue-500 hover:underline">
+            Forgot Password?
+          </a>
         </div>
 
         <button
           type="submit"
-          className="w-full bg-blue-500 text-white py-2 rounded-md hover:bg-blue-600 transition"
+          className="w-full bg-blue-500 text-white py-2 rounded-md hover:bg-blue-600 transition mb-4"
         >
           Login
         </button>
+
+        <p className="text-center text-gray-600 text-sm">
+          Don't have an account?{" "}
+          <a href="#" className="text-blue-500 hover:underline">
+            Create New Account
+          </a>
+        </p>
       </form>
     </div>
   );
